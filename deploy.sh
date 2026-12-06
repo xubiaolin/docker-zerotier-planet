@@ -141,6 +141,7 @@ install() {
 
     docker rm -f ${CONTAINER_NAME} || true
     rm -rf ${ZEROTIER_PATH}
+    mkdir -p "${DIST_PATH}" "${ZTNCUI_PATH}" "${ZEROTIER_PATH}/one" "${CONFIG_PATH}"
 
     ZT_PORT=$(read_port "请输入zerotier-planet要使用的端口号，例如9994: ")
     API_PORT=$(read_port "请输入zerotier-planet的API端口号，例如3443: ")
